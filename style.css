@@ -1,0 +1,67 @@
+/* Style inline pour le menu de navigation */
+.display {
+    display: inline;
+    justify-content: space-around;
+    list-style-type: none;
+}
+.display li {
+    display: inline;
+    font-size: larger;
+    margin: 0 10px;
+    background-color: burlywood;
+}
+/* Changement de style pour les sections */
+.table {
+    display: table;
+    color: black;
+    width: 100%;
+    border-collapse: collapse;
+}
+.header {
+    background-color: whitesmoke;
+    color: black;
+    padding: 10px 0;
+    border-radius: 0% 0% 10px 10px;
+}
+/* Changement de style pour les titres des sections */
+section h1 {
+    color: black;
+    bold: true;
+    text-align: left;
+    font-size: larger;
+    margin-top: 20px;
+    background-color: aquamarine;
+}
+/* changement de la police en roboto */
+body {
+    font-family: roboto, sans-serif;
+    font-size: large;
+    background-color: black;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+.th {
+    background-color: aquamarine;
+    color: black;
+    font-weight: bold;
+}
+/* ajout d'une image de fond */
+body { 
+    background-image: url(Images/Portfolio1.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: black;
+    margin: 0;
+    padding: 0;
+}   
+section p {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+

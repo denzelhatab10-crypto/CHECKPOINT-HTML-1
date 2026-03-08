@@ -4,11 +4,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<header>
+<style>
+    body {
+        background-color: whitesmoke;
+        color: black;
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+    nav,ul,li {
+        display: inline-block;
+        justify-content: center;
+        list-style-type: none;
+        background-color: whitesmoke;
+        color: black;
+        padding: 10px 0;
+        margin: 0;
+        width: 100%;
+    }
+</style>
+<body> 
+<header class="header">
     <nav>
-        <ul>
+        <!-- Menu de navigation inline-->
+        <ul class="display">
             <li><a href="Accueil">ACCUEIL</a></li>
             <li><a href="#Apropos">À PROPOS</a></li>
             <li><a href="#Expérience professionnelle">EXPÉRIENCE PROFESSIONNELLE</a></li>
@@ -16,7 +37,7 @@
             <li><a href="#Contact">CONTACT</a></li>
         </ul>
     </nav>
-</header>
+</header class="section">
 <!-- Section A propos -->
  <section id="Apropos">
     <h1>À PROPOS DE MOI</h1>
@@ -28,15 +49,15 @@
 
  </section>
  <!-- Section Expérience professionnelle -->
-    <section id="Experience professionnelle">
+    <section id="Expérience professionnelle">
     <h1>EXPÉRIENCE PROFESSIONNELLE</h1>
     <! -- Tableau des expériences professionnelles -->
    <table border="1">
         <tr>
-            <th>Poste</th>
-            <th>Entreprise</th>
-            <th>Durée</th>
-            <th>Tâches effectuées</th>
+            <th class="th">Poste</th>
+            <th class="th">Entreprise</th>
+            <th class="th">Durée</th>
+            <th class="th">Tâches effectuées</th>
         </tr>
         <!-- Ligne 1 -->
         <tr>
